@@ -8,4 +8,4 @@ The purpose of this Wiki is to show how to use the `meta-compulab-imx8` layer in
 2. [[Install on SD card|02.-Install on SD card]]
 3. [[Boot from SD card|03.-Boot from SD card]]
 4. [Ho To Install on Internal Media](https://github.com/compulab-yokneam/meta-compulab/wiki/04.-CompuLab-Deployment-Tool)
-5. [[Known Issues|99.-Known-issues]]
+5. [[Ho To Install U-Boot on Internal Media|04.-U-Boot]]
