@@ -1,4 +1,4 @@
-Welcome to the meta-compulab-imx8 wiki!
+Welcome to the CompuLab's CL-SOM-iMX8 Yocto wiki!
 
 # Intro
 The purpose of these Wiki pages is to show how to use the `meta-compulab-imx8` layer in order to build and deploy  `CL-SOM-iMX8 Yocto images`
