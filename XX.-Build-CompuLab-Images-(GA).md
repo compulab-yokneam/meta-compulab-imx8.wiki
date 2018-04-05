@@ -37,7 +37,7 @@ repo sync
 
 ### Clone `meta-compulab` and `meta-compulab-imx8` layers:
 <pre>
-git clone -b devel_ga https://github.com/compulab-yokneam/meta-compulab sources/meta-compulab
+git clone -b devel https://github.com/compulab-yokneam/meta-compulab sources/meta-compulab
 git clone -b devel_ga https://github.com/compulab-yokneam/meta-compulab-imx8 sources/meta-compulab-imx8
 </pre>
 
