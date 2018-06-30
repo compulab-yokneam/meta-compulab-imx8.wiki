@@ -1,0 +1,1 @@
+[CL-SOM-iMX8 - NXP i.MX8 System-on-Module](http://www.compulab.com/products/computer-on-modules/cl-som-imx8-nxp-i-mx-8-system-on-module-computer/)
